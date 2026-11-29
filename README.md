@@ -7,8 +7,8 @@
 | Система | Скачать |
 |---|---|
 | macOS 13+ | [![Apple Silicon](https://img.shields.io/badge/Apple_Silicon-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.11.4/ORRYX-Wizard-0.11.4-macos-arm64.dmg) [![Intel](https://img.shields.io/badge/Intel-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.11.4/ORRYX-Wizard-0.11.4-macos-x86_64.dmg) |
-| Windows x64 | [![Установщик x64](https://img.shields.io/badge/Установщик_x64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.11.9/ORRYX-Wizard-0.11.9-windows-x64-setup.exe) [![Portable x64](https://img.shields.io/badge/Portable_x64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.11.9/ORRYX-Wizard-0.11.9-windows-x64-portable.zip) |
-| Windows 11 ARM64 · экспериментальная | [![Установщик ARM64](https://img.shields.io/badge/Установщик_ARM64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.11.9/ORRYX-Wizard-0.11.9-windows-arm64-setup.exe) [![Portable ARM64](https://img.shields.io/badge/Portable_ARM64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.11.9/ORRYX-Wizard-0.11.9-windows-arm64-portable.zip) |
+| Windows x64 | [![Установщик x64](https://img.shields.io/badge/Установщик_x64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.12.0/ORRYX-Wizard-0.12.0-windows-x64-setup.exe) [![Portable x64](https://img.shields.io/badge/Portable_x64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.12.0/ORRYX-Wizard-0.12.0-windows-x64-portable.zip) |
+| Windows 11 ARM64 · экспериментальная | [![Установщик ARM64](https://img.shields.io/badge/Установщик_ARM64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.12.0/ORRYX-Wizard-0.12.0-windows-arm64-setup.exe) [![Portable ARM64](https://img.shields.io/badge/Portable_ARM64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.12.0/ORRYX-Wizard-0.12.0-windows-arm64-portable.zip) |
 
 [Все выпуски и история изменений](https://github.com/orryxvpn/orryx-wizard/releases)
 
@@ -46,6 +46,10 @@ Wizard сразу узнаёт модель и называет причину, 
 ## Панель ORRYX
 
 После настройки откройте локальную панель кнопкой в Wizard: живые графики трафика и соединений, выбор серверов, смена ссылки подписки с резервной копией и проверка задержки. Срок подписки отображается по данным сервиса; кнопка «Продлить» открывает кабинет. Адрес и пароль панели появятся в конце настройки.
+
+## Что мастер отправляет
+
+Если включена галочка «Отправлять отчёты» (по умолчанию включена), мастер отправляет на wizard.orryx.org отчёт об установке: модель и прошивку роутера, шаги и текст ошибки, а также анонимные отметки, до какого шага дошла настройка. Пароли, ссылки подписки, внешние IP- и MAC-адреса не отправляются. Отчёт помогает поддержке найти причину по коду вида W-XXXXXX. Отключить: меню «…» → «Отправлять отчёты об установке».
 
 ## Обновления
 
