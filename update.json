@@ -1,36 +1,36 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.12.14",
-    "published_at": "2026-11-30T02:35:16.661053+00:00",
-    "expires_at": "2027-02-28T02:35:16.661053+00:00",
-    "release_url": "https://github.com/orryxvpn/orryx-wizard/releases/tag/v0.12.14",
+    "version": "0.12.15",
+    "published_at": "2026-11-30T03:58:08.271407+00:00",
+    "expires_at": "2027-02-28T03:58:08.271407+00:00",
+    "release_url": "https://github.com/orryxvpn/orryx-wizard/releases/tag/v0.12.15",
     "files": [
       {
-        "name": "ORRYX-Wizard-0.12.14-windows-arm64-portable.zip",
-        "bytes": 101875269,
-        "sha256": "9935f60048dcbc629b34a511495f268fa68b1439446069408779feb53d9a351f",
-        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.12.14/ORRYX-Wizard-0.12.14-windows-arm64-portable.zip"
+        "name": "ORRYX-Wizard-0.12.15-windows-arm64-portable.zip",
+        "bytes": 101877017,
+        "sha256": "7240f0b73b6dddb803cf8813c0de3ac9bcb9edd35f0ba6e4f570802a59cb90b9",
+        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.12.15/ORRYX-Wizard-0.12.15-windows-arm64-portable.zip"
       },
       {
-        "name": "ORRYX-Wizard-0.12.14-windows-arm64-setup.exe",
-        "bytes": 88462315,
-        "sha256": "ab255a90c3af746d668136d7a8deeba6cde334f880480367cb59fc99a833c8a6",
-        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.12.14/ORRYX-Wizard-0.12.14-windows-arm64-setup.exe"
+        "name": "ORRYX-Wizard-0.12.15-windows-arm64-setup.exe",
+        "bytes": 88463715,
+        "sha256": "99ea56f68bbf99b25317a1773f638cb74b9748d7d56cfbf9ec35469666330b9b",
+        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.12.15/ORRYX-Wizard-0.12.15-windows-arm64-setup.exe"
       },
       {
-        "name": "ORRYX-Wizard-0.12.14-windows-x64-portable.zip",
-        "bytes": 73516888,
-        "sha256": "8781492b4eb0d136da3bed5d0ce84807c826b1d6a90b9b615c7d2a2c1d11e101",
-        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.12.14/ORRYX-Wizard-0.12.14-windows-x64-portable.zip"
+        "name": "ORRYX-Wizard-0.12.15-windows-x64-portable.zip",
+        "bytes": 73519970,
+        "sha256": "84e6cc74819d6f4351b1fa950e520d68900d52d1d64b51d59ddbc66e6e8b8eb5",
+        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.12.15/ORRYX-Wizard-0.12.15-windows-x64-portable.zip"
       },
       {
-        "name": "ORRYX-Wizard-0.12.14-windows-x64-setup.exe",
-        "bytes": 75342542,
-        "sha256": "5814d1dedd1328c5403c24ffefb91080173bac64761d17bb400cc35976c3420b",
-        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.12.14/ORRYX-Wizard-0.12.14-windows-x64-setup.exe"
+        "name": "ORRYX-Wizard-0.12.15-windows-x64-setup.exe",
+        "bytes": 75346603,
+        "sha256": "1870d06ceeef81e727f8b787cacf11864b145cd5a9e753cf604ab3bcbef6d4de",
+        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.12.15/ORRYX-Wizard-0.12.15-windows-x64-setup.exe"
       }
     ]
   },
-  "signature": "JmWZeoxKZDPNLh6/LuOvz9IB2cDOYahqhZi3BDkG6D6dsSzSiOm8HICe3ZKGNkoDMOkFC1g+IMDpj6GVM+irDQ=="
+  "signature": "VKow0/IbQ1BnID7ds8f7pEt0JPOVIa4dJpZiuBejT+BhX3eieYy5/z8KcBPcKLYaFYWq3MhGqIf5XlPyJubVBg=="
 }
