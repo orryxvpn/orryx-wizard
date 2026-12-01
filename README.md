@@ -27,7 +27,7 @@
 - **Keenetic и Netcraze** с USB-портом — на заводской прошивке, нужна флешка.
 - **Xiaomi Redmi AX1800 (RA71)** — на заводской прошивке.
 - **GL.iNet** — на заводской прошивке 4.x.
-- **Более 500 моделей с OpenWrt 21.02 и новее**: ASUS, TP-Link, Xiaomi, Cudy, Netgear, Linksys, D-Link, Zyxel, MikroTik и другие.
+- **272 модели домашних роутеров с OpenWrt 21.02 и новее**: ASUS, TP-Link, Xiaomi, Cudy, Netgear, Linksys, D-Link, Zyxel и другие.
 
 Полный список по производителям — в [ROUTERS.md](ROUTERS.md).
 
