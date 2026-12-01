@@ -13,4 +13,4 @@ ORRYX Wizard uses unmodified third-party libraries. Their own licenses continue 
 
 Router components Mihomo, XKeen and Entware are fetched separately from their upstream sources; their licenses and distribution terms apply. The Wizard does not claim exclusive rights over those components.
 
-Локальный сервер панели использует стандартную библиотеку Go (BSD-3-Clause). Уведомление Go Authors включено в ресурсы сборки: go-LICENSE.txt.
+The local panel server uses the Go standard library (BSD-3-Clause). The Go Authors notice is included in the build resources: go-LICENSE.txt.
