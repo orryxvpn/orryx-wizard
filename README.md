@@ -7,8 +7,8 @@
 | Система | Скачать |
 |---|---|
 | macOS 13+ · версия 0.13.2 | [![Apple Silicon](https://img.shields.io/badge/Apple_Silicon-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.13.2/ORRYX-Wizard-0.13.2-macos-arm64.dmg) [![Intel](https://img.shields.io/badge/Intel-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.13.2/ORRYX-Wizard-0.13.2-macos-x86_64.dmg) |
-| Windows x64 | [![Установщик x64](https://img.shields.io/badge/Установщик_x64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.14.0/ORRYX-Wizard-0.14.0-windows-x64-setup.exe) [![Portable x64](https://img.shields.io/badge/Portable_x64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.14.0/ORRYX-Wizard-0.14.0-windows-x64-portable.zip) |
-| Windows 11 ARM64 · экспериментальная | [![Установщик ARM64](https://img.shields.io/badge/Установщик_ARM64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.14.0/ORRYX-Wizard-0.14.0-windows-arm64-setup.exe) [![Portable ARM64](https://img.shields.io/badge/Portable_ARM64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.14.0/ORRYX-Wizard-0.14.0-windows-arm64-portable.zip) |
+| Windows x64 | [![Установщик x64](https://img.shields.io/badge/Установщик_x64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.15.0/ORRYX-Wizard-0.15.0-windows-x64-setup.exe) [![Portable x64](https://img.shields.io/badge/Portable_x64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.15.0/ORRYX-Wizard-0.15.0-windows-x64-portable.zip) |
+| Windows 11 ARM64 · экспериментальная | [![Установщик ARM64](https://img.shields.io/badge/Установщик_ARM64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.15.0/ORRYX-Wizard-0.15.0-windows-arm64-setup.exe) [![Portable ARM64](https://img.shields.io/badge/Portable_ARM64-Скачать-147d58?style=for-the-badge)](https://github.com/orryxvpn/orryx-wizard/releases/download/v0.15.0/ORRYX-Wizard-0.15.0-windows-arm64-portable.zip) |
 
 [Все выпуски и история изменений](https://github.com/orryxvpn/orryx-wizard/releases)
 
@@ -32,7 +32,7 @@
 
 Полный список по производителям — в [ROUTERS.md](ROUTERS.md).
 
-Роутеру нужно от 256 МБ оперативной памяти. MikroTik на процессорах MIPS (hAP ac, hAP ac lite, hEX) не подходят: в RouterOS для них нет контейнеров. В заводских прошивках TP-Link, ASUS, Cudy и в mesh-системах Deco нужного VPN-клиента нет: такой роутер подойдёт только с OpenWrt. Если модель не подходит, Wizard скажет об этом и назовёт причину до любых изменений.
+Роутеру нужно от 256 МБ оперативной памяти. MikroTik на процессорах MIPS (hAP ac, hAP ac lite, hEX) не подходят: в RouterOS для них нет контейнеров. В заводских прошивках TP-Link, ASUS, Cudy, D-Link и в mesh-системах Deco нужного VPN-клиента нет: такой роутер подойдёт только с OpenWrt. Если модель не подходит, Wizard скажет об этом и назовёт причину до любых изменений.
 
 ## Безопасность
 
