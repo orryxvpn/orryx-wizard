@@ -1,48 +1,48 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.22.2",
-    "published_at": "2026-12-10T10:14:28.116663+00:00",
-    "expires_at": "2027-03-10T10:14:28.116663+00:00",
-    "release_url": "https://github.com/orryxvpn/orryx-wizard/releases/tag/v0.22.2",
+    "version": "0.22.3",
+    "published_at": "2026-12-10T11:08:46.473731+00:00",
+    "expires_at": "2027-03-10T11:08:46.473731+00:00",
+    "release_url": "https://github.com/orryxvpn/orryx-wizard/releases/tag/v0.22.3",
     "files": [
       {
-        "name": "ORRYX-Wizard-0.22.2-macos-arm64.dmg",
-        "bytes": 42095570,
-        "sha256": "91a1c3a773f4d70cd52ad32a1cec0cbccc2538ea88930180b273ac62549f987c",
-        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.2/ORRYX-Wizard-0.22.2-macos-arm64.dmg"
+        "name": "ORRYX-Wizard-0.22.3-macos-arm64.dmg",
+        "bytes": 42096400,
+        "sha256": "67e7403f983e9c22cff552088ce7fe558ea507144b110fc4d4b41a25f3833bea",
+        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.3/ORRYX-Wizard-0.22.3-macos-arm64.dmg"
       },
       {
-        "name": "ORRYX-Wizard-0.22.2-macos-x86_64.dmg",
-        "bytes": 45498569,
-        "sha256": "09fa30bb8c6d4d8b8b6277a220cc32ffa4211b53646722e32527a5aeb4022d4a",
-        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.2/ORRYX-Wizard-0.22.2-macos-x86_64.dmg"
+        "name": "ORRYX-Wizard-0.22.3-macos-x86_64.dmg",
+        "bytes": 45497468,
+        "sha256": "dc6960f51cbfdb9a3f67e0b5ecfb2336e2bc4b11c160daa87528813bc25a9dfa",
+        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.3/ORRYX-Wizard-0.22.3-macos-x86_64.dmg"
       },
       {
-        "name": "ORRYX-Wizard-0.22.2-windows-arm64-portable.zip",
-        "bytes": 102957247,
-        "sha256": "502e9623a9234b2a11a99aa819120dfadb668109a85f9519f2e61064e22fab33",
-        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.2/ORRYX-Wizard-0.22.2-windows-arm64-portable.zip"
+        "name": "ORRYX-Wizard-0.22.3-windows-arm64-portable.zip",
+        "bytes": 102958613,
+        "sha256": "08dc234daf750f6b556a8a2e577c7ebca0d19ab316d31fab7a8f972a10360155",
+        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.3/ORRYX-Wizard-0.22.3-windows-arm64-portable.zip"
       },
       {
-        "name": "ORRYX-Wizard-0.22.2-windows-arm64-setup.exe",
-        "bytes": 89350635,
-        "sha256": "849dd0a2eff1b4e4208313cbdf1defdbea9373158d8f1c75e4683869accb5ca4",
-        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.2/ORRYX-Wizard-0.22.2-windows-arm64-setup.exe"
+        "name": "ORRYX-Wizard-0.22.3-windows-arm64-setup.exe",
+        "bytes": 89351622,
+        "sha256": "feb2c1b7a39df78e36454a3e52f5f97b8d62740bd21897817513d45502ae5901",
+        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.3/ORRYX-Wizard-0.22.3-windows-arm64-setup.exe"
       },
       {
-        "name": "ORRYX-Wizard-0.22.2-windows-x64-portable.zip",
-        "bytes": 74624402,
-        "sha256": "9cfe410562c4e940fb4fd3b88733dc4dc5ab0acd14b77f77ea38b164330fe041",
-        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.2/ORRYX-Wizard-0.22.2-windows-x64-portable.zip"
+        "name": "ORRYX-Wizard-0.22.3-windows-x64-portable.zip",
+        "bytes": 74625781,
+        "sha256": "1704e3da16ad7b5003e752e2a12430c6bc77eb9e03f4bf5e97a615f2ba7ec3f9",
+        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.3/ORRYX-Wizard-0.22.3-windows-x64-portable.zip"
       },
       {
-        "name": "ORRYX-Wizard-0.22.2-windows-x64-setup.exe",
-        "bytes": 76450094,
-        "sha256": "7945f5573d1d634f1bb9f01430ca2a149dfbe94cf7ba2fd3c83fd1a9a30b4720",
-        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.2/ORRYX-Wizard-0.22.2-windows-x64-setup.exe"
+        "name": "ORRYX-Wizard-0.22.3-windows-x64-setup.exe",
+        "bytes": 76451354,
+        "sha256": "654514878f5534baa75d1bd9d39e26ab76482dca2109b183db1336ff7dfafb5e",
+        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.3/ORRYX-Wizard-0.22.3-windows-x64-setup.exe"
       }
     ]
   },
-  "signature": "roloW7ysOREZxWHNgg0fWIfNIC12FryMmC1OSaJhmHHTPcaxcOYs+wnvcKi2C5uD/O942WU1EQtFd9d8DUnFDw=="
+  "signature": "wYFZwv2iOAwuCom48eeA+yUO00lxQXi/SW+HS3B9Q0mXbc5KxCYZ4XeRDrPKhZqc5rPpY4Ci4BC3YP2rxHfNBQ=="
 }
