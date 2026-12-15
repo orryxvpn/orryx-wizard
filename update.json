@@ -2,10 +2,22 @@
   "payload": {
     "schema": 1,
     "version": "0.22.4",
-    "published_at": "2026-12-15T19:09:33.103104+00:00",
-    "expires_at": "2027-03-15T19:09:33.103104+00:00",
+    "published_at": "2026-12-15T21:17:00.145764+00:00",
+    "expires_at": "2027-03-15T21:17:00.145764+00:00",
     "release_url": "https://github.com/orryxvpn/orryx-wizard/releases/tag/v0.22.4",
     "files": [
+      {
+        "name": "ORRYX-Wizard-0.22.4-macos-arm64.dmg",
+        "bytes": 42101138,
+        "sha256": "69c59b2f1e21ad3feeedf40b5106ec8c7228e2f2eb4105fc5068d710ba2cdd36",
+        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.4/ORRYX-Wizard-0.22.4-macos-arm64.dmg"
+      },
+      {
+        "name": "ORRYX-Wizard-0.22.4-macos-x86_64.dmg",
+        "bytes": 45501350,
+        "sha256": "11ff0ee8c04c6753a52436613f6da15f303af9f7e0b81abcaa75cf4e9bccac05",
+        "url": "https://github.com/orryxvpn/orryx-wizard/releases/download/v0.22.4/ORRYX-Wizard-0.22.4-macos-x86_64.dmg"
+      },
       {
         "name": "ORRYX-Wizard-0.22.4-windows-arm64-portable.zip",
         "bytes": 102961173,
@@ -32,5 +44,5 @@
       }
     ]
   },
-  "signature": "Sr6Qyohgxd3ssVxrJH+doez0NtK9U1Co71F9WW5SjpY5vElkSGwK9eRYMEwRFVVRakdMqiDI00Kr0eSyDH/bDw=="
+  "signature": "eQNPVUuh1VE85SnmSK5DDbdw6YvuO4g4uIuh2KSQzBpZ7YAIhxG4F16Tk5FplvJAld0WqVbJHHrH6TL/eTBVDg=="
 }
